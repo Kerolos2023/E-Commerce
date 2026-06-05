@@ -29,4 +29,5 @@ Users can browse products, filter by categories, add items to the cart, and view
 ---
 
 Live Demo
-https://cool-muffin-840bc8.netlify.app/
+[https://cool-muffin-840bc8.netlify.app/
+](https://glistening-tarsier-4732dc.netlify.app/)
